@@ -1,0 +1,6 @@
+ECHO is on.
+__pycache__/ 
+.env 
+data/raw/ 
+data/processed/ 
+.vscode/ 
